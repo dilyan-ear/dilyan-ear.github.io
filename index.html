@@ -1,0 +1,1318 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿帽子风云俱乐部在线_荒诞喜剧剧集在线观看_黑色幽默情景剧</title>
+<meta name="description" content="绿帽子风云俱乐部在线是一档荒诞黑色喜剧情景剧，提供分集剧情、角色档案、幕后花絮、最新更新与观众评论，适合喜欢都市反讽与群像笑料的情景剧爱好者追更。">
+<meta name="keywords" content="荒诞喜剧,黑色幽默情景剧,都市反讽,群像笑料,分集剧情">
+<style>
+:root{
+  --ink:#1b1f24;
+  --ink-2:#3c4550;
+  --ink-3:#6a7583;
+  --line:#e2e6ea;
+  --line-2:#ccd3da;
+  --bg:#f4f2ee;
+  --panel:#ffffff;
+  --brand:#0e7a5f;
+  --brand-dark:#0a5c48;
+  --brand-soft:#e3f3ee;
+  --accent:#c8452f;
+  --accent-soft:#fbe7e2;
+  --gold:#b98311;
+  --gold-soft:#fdf3dd;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(24,32,40,.06),0 8px 24px -12px rgba(24,32,40,.18);
+  --shadow-sm:0 1px 2px rgba(24,32,40,.07);
+  --maxw:1320px;
+  --sticky-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0}
+body{
+  font-family:var(--font);
+  background:var(--bg);
+  color:var(--ink);
+  font-size:15px;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700;letter-spacing:.01em}
+p{margin:0 0 .85em}
+ul,ol{margin:0 0 .85em;padding-left:1.25em}
+li{margin-bottom:.35em}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ============ 吸顶公告条 + 页头 ============ */
+.sticky-wrap{
+  position:sticky;top:0;z-index:80;
+  box-shadow:0 1px 0 var(--line),0 6px 18px -14px rgba(20,30,40,.35);
+}
+.announce{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand) 55%,#14967a);
+  color:#eafff8;font-size:12.5px;letter-spacing:.02em;
+}
+.announce .inner{
+  max-width:var(--maxw);margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.announce .dot{
+  width:7px;height:7px;border-radius:50%;background:#7df2c9;flex:none;
+  box-shadow:0 0 0 3px rgba(125,242,201,.22);
+}
+.announce strong{color:#fff;font-weight:600}
+.announce .sep{opacity:.45}
+.announce a{margin-left:auto;color:#fff;border-bottom:1px solid rgba(255,255,255,.45);white-space:nowrap}
+.announce a:hover{color:#c8ffe9}
+
+.site-header{background:rgba(255,255,255,.96);backdrop-filter:saturate(140%) blur(8px);border-bottom:1px solid var(--line)}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand-mark{width:42px;height:42px;flex:none}
+.brand-text{display:flex;flex-direction:column;line-height:1.2}
+.brand-name{font-size:17.5px;font-weight:800;letter-spacing:.02em;color:var(--ink)}
+.brand-sub{font-size:11px;color:var(--ink-3);letter-spacing:.16em;margin-top:2px}
+.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+.main-nav a{
+  padding:7px 12px;border-radius:999px;font-size:14px;color:var(--ink-2);
+  transition:background .18s,color .18s;white-space:nowrap;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.header-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:210px;padding:8px 12px 8px 32px;border:1px solid var(--line-2);
+  border-radius:999px;font-size:13.5px;background:#fbfbfa;color:var(--ink);
+  transition:border-color .18s,box-shadow .18s,width .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(14,122,95,.14);background:#fff}
+.search-box svg{position:absolute;left:11px;width:15px;height:15px;color:var(--ink-3);pointer-events:none}
+.btn-watch{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--brand);color:#fff;border:none;border-radius:999px;
+  padding:9px 17px;font-size:13.5px;font-weight:600;white-space:nowrap;
+  transition:background .18s,transform .12s;
+}
+.btn-watch:hover{background:var(--brand-dark)}
+.btn-watch:active{transform:translateY(1px)}
+.search-feedback{
+  display:none;font-size:12.5px;color:var(--accent);background:var(--accent-soft);
+  padding:7px 20px;border-top:1px solid #f3d3cb;
+}
+.search-feedback.show{display:block}
+.search-feedback .inner{max-width:var(--maxw);margin:0 auto}
+
+/* ============ 首屏 ============ */
+.hero{
+  background:
+    radial-gradient(1100px 380px at 82% -10%,rgba(14,122,95,.16),transparent 68%),
+    radial-gradient(720px 300px at 8% 110%,rgba(200,69,47,.10),transparent 70%),
+    linear-gradient(180deg,#ffffff,#f7f5f0);
+  border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:radial-gradient(rgba(27,31,36,.055) 1px,transparent 1px);
+  background-size:22px 22px;
+  mask-image:linear-gradient(160deg,rgba(0,0,0,.6),transparent 62%);
+  -webkit-mask-image:linear-gradient(160deg,rgba(0,0,0,.6),transparent 62%);
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:46px 20px 42px;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:44px;align-items:center;position:relative;z-index:1;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:12.5px;font-weight:600;color:var(--brand-dark);
+  background:var(--brand-soft);border:1px solid #cbe8df;
+  padding:5px 13px;border-radius:999px;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(26px,3.5vw,42px);
+  letter-spacing:.015em;margin:16px 0 0;color:var(--ink);
+  line-height:1.22;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 64%,rgba(200,69,47,.22) 64%);
+  padding:0 2px;
+}
+.hero-lead{
+  margin-top:15px;font-size:15.5px;color:var(--ink-2);max-width:34em;line-height:1.85;
+}
+.hero-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.chip{
+  font-size:12.5px;padding:4px 11px;border-radius:999px;
+  background:#fff;border:1px solid var(--line-2);color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:6px;
+}
+.chip b{color:var(--brand-dark);font-weight:700}
+.hero-actions{display:flex;flex-wrap:wrap;gap:11px;margin-top:24px}
+.btn-primary,.btn-ghost{
+  display:inline-flex;align-items:center;gap:8px;border-radius:10px;
+  padding:11px 22px;font-size:14.5px;font-weight:600;transition:.18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px -12px rgba(14,122,95,.9)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line-2)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+
+/* 首屏视觉：原创 SVG 俱乐部霓虹牌 */
+.hero-visual{position:relative;display:flex;justify-content:center}
+.hero-card{
+  width:100%;max-width:430px;background:#14211d;border-radius:18px;
+  padding:22px 22px 18px;box-shadow:0 30px 60px -30px rgba(10,40,32,.55),0 2px 0 rgba(255,255,255,.5) inset;
+  border:1px solid #24403a;position:relative;overflow:hidden;
+}
+.hero-card::before{
+  content:"";position:absolute;inset:-40% -10% auto auto;width:220px;height:220px;
+  background:radial-gradient(circle,rgba(125,242,201,.30),transparent 68%);
+}
+.hero-svg{width:100%;height:auto;display:block;position:relative}
+.hero-card-foot{
+  display:flex;justify-content:space-between;align-items:center;gap:12px;
+  margin-top:12px;padding-top:12px;border-top:1px dashed rgba(125,242,201,.28);
+  font-size:11.5px;color:#8fd8c3;letter-spacing:.05em;
+}
+.pulse{display:inline-flex;align-items:center;gap:6px}
+.pulse i{
+  width:7px;height:7px;border-radius:50%;background:#7df2c9;display:inline-block;
+  animation:pulse 1.8s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.75)}}
+
+/* ============ 布局：三栏门户 ============ */
+.shell{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px 10px;
+}
+.portal{
+  display:grid;
+  grid-template-columns:176px minmax(0,1fr) 250px;
+  gap:26px;align-items:start;padding-top:28px;
+}
+.side{
+  position:sticky;top:calc(var(--sticky-h) + 14px);
+  align-self:start;
+}
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 12px;box-shadow:var(--shadow-sm);margin-bottom:16px;
+}
+.side-title{
+  font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--ink-3);
+  text-transform:uppercase;margin:0 0 10px;padding-left:6px;
+}
+.chan-list{list-style:none;margin:0;padding:0}
+.chan-list li{margin:0}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:8px 9px;border-radius:8px;font-size:13.5px;color:var(--ink-2);
+  transition:.16s;
+}
+.chan-list a:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chan-list a .n{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.chan-list a:hover .n{color:var(--brand)}
+
+.hot-list{list-style:none;margin:0;padding:0;counter-reset:h}
+.hot-list li{counter-increment:h;display:flex;gap:9px;padding:7px 4px;border-bottom:1px dashed var(--line);font-size:13.5px;line-height:1.5}
+.hot-list li:last-child{border-bottom:none}
+.hot-list li::before{
+  content:counter(h,decimal-leading-zero);font-size:11px;font-weight:700;
+  color:var(--ink-3);font-variant-numeric:tabular-nums;flex:none;padding-top:3px;
+}
+.hot-list li:nth-child(-n+3)::before{color:var(--accent)}
+.hot-list a:hover{color:var(--brand-dark);text-decoration:underline;text-underline-offset:3px}
+
+.update-feed{list-style:none;margin:0;padding:0}
+.update-feed li{display:flex;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.55}
+.update-feed li:last-child{border-bottom:none}
+.update-feed time{flex:none;color:var(--ink-3);font-size:11.5px;font-variant-numeric:tabular-nums;padding-top:2px}
+
+/* ============ 主内容通用 ============ */
+.main{min-width:0}
+.section{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 24px 20px;margin-bottom:24px;box-shadow:var(--shadow-sm);
+  scroll-margin-top:calc(var(--sticky-h) + 14px);
+}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.section-head h2{
+  font-size:19.5px;display:flex;align-items:center;gap:10px;color:var(--ink);
+}
+.section-head h2::before{
+  content:"";width:4px;height:19px;border-radius:2px;background:var(--brand);flex:none;
+}
+.section-desc{font-size:13px;color:var(--ink-3);max-width:52ch;line-height:1.7;margin:0}
+.section-link{font-size:13px;color:var(--brand-dark);font-weight:600;white-space:nowrap;border-bottom:1px solid #bfe3d7;padding-bottom:1px}
+.section-link:hover{color:var(--accent);border-color:#f0c3b8}
+
+/* 概览 */
+.overview p{color:var(--ink-2);font-size:14.5px;line-height:1.9}
+.overview .lead-para{font-size:15px;color:var(--ink)}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.stat{text-align:left}
+.stat b{display:block;font-size:21px;color:var(--brand-dark);font-variant-numeric:tabular-nums;letter-spacing:.01em}
+.stat span{font-size:12px;color:var(--ink-3)}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.film-card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  background:#fdfdfc;display:flex;flex-direction:column;transition:.2s;
+}
+.film-card:hover{border-color:#bcd9d0;box-shadow:var(--shadow);transform:translateY(-2px)}
+.film-card figure{margin:0;position:relative;aspect-ratio:4/3;overflow:hidden;background:#e8ebe9}
+.film-card img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.film-card:hover img{transform:scale(1.035)}
+.film-badge{
+  position:absolute;top:9px;left:9px;font-size:11px;font-weight:700;
+  padding:3px 9px;border-radius:6px;background:rgba(20,33,29,.82);color:#c8ffe9;letter-spacing:.03em;
+}
+.film-body{padding:12px 13px 13px;display:flex;flex-direction:column;gap:7px;flex:1}
+.film-body h3{font-size:14.5px;line-height:1.45}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{
+  font-size:11px;padding:2px 7px;border-radius:4px;
+  background:#f1f3f2;color:var(--ink-3);border:1px solid #e6e9e7;
+}
+.tag.t-brand{background:var(--brand-soft);color:var(--brand-dark);border-color:#cbe8df}
+.tag.t-accent{background:var(--accent-soft);color:#a3341f;border-color:#f3d3cb}
+.tag.t-gold{background:var(--gold-soft);color:#8a6208;border-color:#f0e0ba}
+.film-note{font-size:12.5px;color:var(--ink-2);line-height:1.7;margin:0;flex:1}
+.film-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:8px;margin-top:2px}
+.film-foot .score{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 最新更新列表 */
+.update-table{list-style:none;margin:0;padding:0}
+.update-table li{
+  display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;
+  padding:11px 0;border-bottom:1px solid var(--line);align-items:baseline;
+}
+.update-table li:last-child{border-bottom:none}
+.update-table .ep{
+  font-size:11.5px;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);
+  border:1px solid #cbe8df;border-radius:5px;padding:2px 0;text-align:center;letter-spacing:.02em;
+}
+.update-table .ep.new{background:var(--accent-soft);color:#a3341f;border-color:#f3d3cb}
+.update-table .u-title{font-size:14px;font-weight:600;color:var(--ink)}
+.update-table .u-desc{font-size:12.8px;color:var(--ink-3);line-height:1.65;margin-top:2px}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat-btn{
+  display:flex;flex-direction:column;gap:3px;text-align:left;
+  background:#fbfbfa;border:1px solid var(--line-2);border-radius:var(--radius-sm);
+  padding:12px 13px;transition:.18s;color:var(--ink);
+}
+.cat-btn:hover{border-color:var(--brand);background:var(--brand-soft)}
+.cat-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.cat-btn.active .cat-n{color:rgba(255,255,255,.75)}
+.cat-name{font-size:13.8px;font-weight:700}
+.cat-n{font-size:11px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.filter-note{font-size:12.5px;color:var(--ink-3);margin-top:12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.filter-note b{color:var(--brand-dark)}
+.filter-empty{display:none;font-size:13px;color:var(--accent);background:var(--accent-soft);border:1px dashed #f0c3b8;border-radius:8px;padding:10px 14px;margin-top:12px}
+.filter-empty.show{display:block}
+.is-hidden{display:none !important}
+
+/* 深度解析 */
+.deep h3{font-size:15.5px;margin:22px 0 9px;color:var(--ink);display:flex;align-items:center;gap:8px}
+.deep h3:first-of-type{margin-top:0}
+.deep h3 .k{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:22px;height:22px;border-radius:6px;font-size:12px;
+  background:var(--brand-soft);color:var(--brand-dark);border:1px solid #cbe8df;flex:none;
+}
+.deep p{font-size:14.5px;color:var(--ink-2);line-height:1.9}
+.deep ul{font-size:14.3px;color:var(--ink-2);line-height:1.85}
+.deep ul li strong{color:var(--ink)}
+.deep .pull{
+  border-left:3px solid var(--brand);background:var(--brand-soft);
+  padding:12px 16px;border-radius:0 8px 8px 0;font-size:14px;color:#134e40;margin:16px 0;
+}
+.deep .pull em{font-style:normal;font-weight:700}
+
+/* 体验指南：编号步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:s;display:grid;gap:12px}
+.steps li{
+  counter-increment:s;display:grid;grid-template-columns:34px minmax(0,1fr);gap:13px;
+  background:#fbfbfa;border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 15px;
+}
+.steps li::before{
+  content:counter(s);width:28px;height:28px;border-radius:8px;
+  background:var(--brand);color:#fff;font-size:13px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;flex:none;
+}
+.steps h4{font-size:14px;margin:0 0 4px}
+.steps p{font-size:13.2px;color:var(--ink-3);margin:0;line-height:1.75}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius-sm);margin-bottom:9px;background:#fdfdfc;overflow:hidden}
+.faq-item[open]{border-color:#bcd9d0;background:#fff}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:12px 15px;font-size:14px;font-weight:600;
+  display:flex;align-items:center;gap:10px;color:var(--ink);
+}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::before{
+  content:"?";flex:none;width:20px;height:20px;border-radius:5px;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center;
+}
+.faq-item summary::after{
+  content:"+";margin-left:auto;color:var(--ink-3);font-size:17px;font-weight:400;line-height:1;
+}
+.faq-item[open] summary::after{content:"–";color:var(--brand-dark)}
+.faq-item .ans{padding:0 15px 13px 45px;font-size:13.4px;color:var(--ink-2);line-height:1.85;margin:0}
+
+/* 评论 */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.comment{
+  background:#fbfbfa;border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:12px 14px;font-size:13.2px;color:var(--ink-2);line-height:1.7;
+}
+.comment .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.avatar{
+  width:24px;height:24px;border-radius:50%;flex:none;font-size:11px;font-weight:700;
+  display:flex;align-items:center;justify-content:center;color:#fff;
+}
+.comment .nick{font-size:12.5px;font-weight:700;color:var(--ink)}
+.comment .meta{font-size:11px;color:var(--ink-3);margin-left:auto}
+.comment p{margin:0}
+
+/* 资讯 */
+.news-list{display:grid;gap:13px}
+.news-item{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px;border-bottom:1px solid var(--line);padding-bottom:13px}
+.news-item:last-child{border-bottom:none;padding-bottom:0}
+.news-item figure{margin:0;border-radius:8px;overflow:hidden;aspect-ratio:3/2;background:#e8ebe9}
+.news-item img{width:100%;height:100%;object-fit:cover}
+.news-item h3{font-size:14px;margin-bottom:3px;line-height:1.5}
+.news-item .date{font-size:11.5px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.news-item p{font-size:13px;color:var(--ink-3);margin:4px 0 0;line-height:1.7}
+
+/* 相关推荐 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:8px}
+.tag-index a{
+  font-size:13px;padding:7px 13px;border-radius:8px;background:#f4f6f5;
+  border:1px solid var(--line-2);color:var(--ink-2);transition:.16s;
+}
+.tag-index a:hover{background:var(--brand);color:#fff;border-color:var(--brand);transform:translateY(-1px)}
+.tag-index a span{color:var(--ink-3);font-size:11px;margin-left:5px}
+.tag-index a:hover span{color:rgba(255,255,255,.75)}
+
+/* 榜单 */
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:r}
+.rank-list li{
+  counter-increment:r;display:grid;grid-template-columns:26px minmax(0,1fr) 62px;
+  gap:12px;align-items:center;padding:10px 2px;border-bottom:1px solid var(--line);
+}
+.rank-list li:last-child{border-bottom:none}
+.rank-list li::before{
+  content:counter(r);width:24px;height:24px;border-radius:6px;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  font-size:12px;font-weight:800;background:#eef1ef;color:var(--ink-3);
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--accent);color:#fff}
+.rank-title{font-size:13.8px;font-weight:600}
+.rank-sub{font-size:11.8px;color:var(--ink-3);margin-top:1px}
+.rank-bar{height:6px;border-radius:3px;background:#eef1ef;overflow:hidden}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),#25b491);border-radius:3px}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #d9e8e3}
+.timeline li{position:relative;padding:0 0 15px 16px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-25px;top:5px;width:10px;height:10px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand);
+}
+.timeline .t-date{font-size:11.5px;font-weight:700;color:var(--brand-dark);letter-spacing:.03em}
+.timeline .t-title{font-size:13.8px;font-weight:600;margin:2px 0 1px}
+.timeline .t-desc{font-size:12.8px;color:var(--ink-3);line-height:1.7}
+
+/* ============ 页尾 ============ */
+.site-footer{background:#14211d;color:#b9c9c3;margin-top:26px;border-top:3px solid var(--brand)}
+.footer-inner{max-width:var(--maxw);margin:0 auto;padding:38px 20px 22px}
+.footer-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:30px;padding-bottom:26px;border-bottom:1px solid #253832}
+.footer-brand .brand-name{color:#fff;font-size:17px}
+.footer-brand .brand-sub{color:#6f857e}
+.footer-brand p{font-size:13px;color:#8ba29a;line-height:1.8;margin:12px 0 0;max-width:32em}
+.footer-col h4{font-size:12.5px;color:#fff;letter-spacing:.1em;margin:0 0 11px;font-weight:700}
+.footer-col ul{list-style:none;margin:0;padding:0}
+.footer-col li{margin-bottom:7px}
+.footer-col a{font-size:13px;color:#9db3ab;transition:color .16s}
+.footer-col a:hover{color:#7df2c9}
+.footer-bottom{
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  padding-top:18px;font-size:12px;color:#6f857e;line-height:1.8;
+}
+.footer-bottom .note{max-width:60ch}
+
+/* ============ 响应式 ============ */
+@media (max-width:1180px){
+  .portal{grid-template-columns:160px minmax(0,1fr) 226px;gap:20px}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  :root{--sticky-h:100px}
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:36px 20px 34px}
+  .hero-visual{order:2;justify-content:flex-start}
+  .hero-card{max-width:520px}
+  .portal{grid-template-columns:minmax(0,1fr) 248px;gap:20px}
+  .side-left{display:none}
+  .main-nav{display:none}
+  .search-box input{width:150px}
+}
+@media (max-width:820px){
+  .comment-grid{grid-template-columns:1fr}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .stat-row{grid-template-columns:repeat(2,1fr);gap:14px}
+}
+@media (max-width:740px){
+  :root{--sticky-h:96px}
+  .announce .inner{padding:6px 14px;font-size:11.5px}
+  .announce a{display:none}
+  .header-inner{padding:10px 14px;gap:12px;flex-wrap:wrap}
+  .brand-mark{width:36px;height:36px}
+  .brand-name{font-size:15.5px}
+  .brand-sub{font-size:10px;letter-spacing:.1em}
+  .header-tools{margin-left:auto;gap:8px}
+  .search-box input{width:118px;padding-left:28px;font-size:12.5px}
+  .btn-watch{padding:8px 13px;font-size:12.5px}
+  .shell{padding:0 14px 8px}
+  .portal{grid-template-columns:minmax(0,1fr);gap:0;padding-top:18px}
+  .side{position:static;margin-top:0}
+  .side-right{margin-top:6px}
+  .section{padding:18px 16px 16px;margin-bottom:16px;border-radius:12px}
+  .hero h1{font-size:26px}
+  .hero-lead{font-size:14.5px}
+  .card-grid{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .update-table li{grid-template-columns:66px minmax(0,1fr);gap:10px}
+  .news-item{grid-template-columns:104px minmax(0,1fr);gap:11px}
+  .footer-top{grid-template-columns:1fr;gap:22px}
+  .footer-bottom{flex-direction:column}
+  .section-head h2{font-size:17.5px}
+  .rank-list li{grid-template-columns:24px minmax(0,1fr) 50px;gap:9px}
+  .faq-item .ans{padding-left:15px}
+}
+@media (max-width:400px){
+  .search-box input{width:96px}
+  .brand-name{font-size:14.5px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 + 页头 -->
+<div class="sticky-wrap">
+  <div class="announce">
+    <div class="inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span><strong>12 月 3 日更新</strong>：第二季第 6 集《假面茶话会》已上线</span>
+      <span class="sep">·</span>
+      <span>本周新增 9 条角色档案与 3 支幕后花絮</span>
+      <a href="#latest">查看更新明细 →</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="绿帽子风云俱乐部在线 首页">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="绿帽子风云俱乐部图形标志">
+          <defs>
+            <linearGradient id="bmG" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#14967a"/>
+              <stop offset="1" stop-color="#0a5c48"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="url(#bmG)"/>
+          <path d="M11 29c0-7 5.6-12.5 12.5-12.5S36 22 36 29" fill="none" stroke="#c8ffe9" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M10.5 29.5h27" stroke="#c8ffe9" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="23.5" cy="12" r="2.6" fill="#7df2c9"/>
+          <path d="M16 34.5h15" stroke="#7df2c9" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3.4"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">绿帽子风云俱乐部在线</span>
+          <span class="brand-sub">CLUB&nbsp;GREEN&nbsp;HAT</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主题导航">
+        <a href="#overview">剧集概览</a>
+        <a href="#featured">精选剧集</a>
+        <a href="#latest">最新更新</a>
+        <a href="#category">分类筛选</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">追剧指南</a>
+        <a href="#faq">常见问答</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/>
+          </svg>
+          <label for="siteSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">站内查找剧集</label>
+          <input id="siteSearch" type="search" placeholder="查找剧集 / 角色" autocomplete="off">
+        </div>
+        <a class="btn-watch" href="#featured">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          立即观看
+        </a>
+      </div>
+    </div>
+    <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite">
+      <div class="inner" id="searchFeedbackText"></div>
+    </div>
+  </header>
+</div>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <span class="hero-eyebrow">荒诞黑色喜剧 · 两季连载中</span>
+      <h1>绿帽子风云俱乐部在线</h1>
+      <p class="hero-lead">
+        一间开在老城区三楼的天台俱乐部，六位各怀心事的会员每周聚会一次，把婚姻、职场与面子问题摊在桌上互相拆解。全剧以单元情景剧结构推进，每集一个误会、一次反转、一场集体圆场，用都市反讽的方式讲透成年人难以启齿的体面焦虑。
+      </p>
+      <div class="hero-meta">
+        <span class="chip">类型 <b>荒诞喜剧</b></span>
+        <span class="chip">全 <b>2 季 · 22 集</b></span>
+        <span class="chip">单集 <b>28 分钟</b></span>
+        <span class="chip">豆瓣 <b>8.4</b></span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn-primary" href="#latest">从第 6 集开始看</a>
+        <a class="btn-ghost" href="#guide">第一次看怎么入门</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="hero-card">
+        <svg class="hero-svg" viewBox="0 0 400 250" role="img" aria-label="绿帽子风云俱乐部会员牌与天台霓虹构图">
+          <rect x="0" y="0" width="400" height="250" rx="12" fill="#0f1a17"/>
+          <g opacity=".5" stroke="#1f3a33" stroke-width="1">
+            <path d="M0 62h400M0 124h400M0 186h400M80 0v250M160 0v250M240 0v250M320 0v250"/>
+          </g>
+          <circle cx="330" cy="52" r="30" fill="none" stroke="#7df2c9" stroke-width="2" opacity=".8"/>
+          <circle cx="330" cy="52" r="18" fill="none" stroke="#7df2c9" stroke-width="1.4" opacity=".5"/>
+          <path d="M300 52h60M330 22v60" stroke="#7df2c9" stroke-width="1.2" opacity=".45"/>
+          <g>
+            <rect x="34" y="66" width="150" height="96" rx="9" fill="#16241f" stroke="#2b4a41"/>
+            <path d="M58 116c0-16 12.5-29 28-29s28 13 28 29" fill="none" stroke="#7df2c9" stroke-width="4" stroke-linecap="round"/>
+            <path d="M56 117h60" stroke="#7df2c9" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="86" cy="78" r="5" fill="#c8452f"/>
+            <rect x="52" y="132" width="52" height="5" rx="2.5" fill="#2b4a41"/>
+            <rect x="52" y="143" width="34" height="5" rx="2.5" fill="#2b4a41"/>
+            <text x="124" y="140" font-size="0" fill="#7df2c9">会员牌</text>
+          </g>
+          <g stroke="#3d6a5d" stroke-width="1.6" fill="none">
+            <path d="M34 196h332" opacity=".6"/>
+            <path d="M64 196v-22M104 196v-34M144 196v-16M184 196v-40M224 196v-24M264 196v-30M304 196v-18M344 196v-36"/>
+          </g>
+          <g fill="#c8452f">
+            <rect x="100" y="176" width="8" height="8" rx="1.5"/>
+            <rect x="220" y="182" width="8" height="8" rx="1.5"/>
+            <rect x="340" y="168" width="8" height="8" rx="1.5"/>
+          </g>
+          <text x="34" y="228" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="13" fill="#7df2c9" letter-spacing="3">CLUB GREEN HAT · SEASON 2</text>
+        </svg>
+        <div class="hero-card-foot">
+          <span class="pulse"><i aria-hidden="true"></i>今晚 20:00 会员茶话会直播</span>
+          <span>EP.06 / 22</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏门户 -->
+<div class="shell">
+  <div class="portal">
+
+    <!-- 左：频道索引 -->
+    <aside class="side side-left" aria-label="频道索引">
+      <div class="side-card">
+        <p class="side-title">频道索引</p>
+        <ul class="chan-list">
+          <li><a href="#featured">单元情景剧<span class="n">22</span></a></li>
+          <li><a href="#category">角色档案<span class="n">18</span></a></li>
+          <li><a href="#latest">幕后花絮<span class="n">14</span></a></li>
+          <li><a href="#deep">台词金句<span class="n">46</span></a></li>
+          <li><a href="#guide">追剧顺序<span class="n">6</span></a></li>
+          <li><a href="#faq">剧情答疑<span class="n">24</span></a></li>
+          <li><a href="#comments">观众短评<span class="n">312</span></a></li>
+          <li><a href="#news">剧集资讯<span class="n">9</span></a></li>
+          <li><a href="#rank">会员热度榜<span class="n">10</span></a></li>
+          <li><a href="#timeline">播出时间线<span class="n">12</span></a></li>
+        </ul>
+      </div>
+      <div class="side-card">
+        <p class="side-title">本季进度</p>
+        <p style="font-size:13px;color:var(--ink-2);margin:0 0 8px;line-height:1.7">第二季共 10 集，已上线 6 集，每周四 20:00 更新一集。</p>
+        <div style="height:7px;border-radius:4px;background:#eef1ef;overflow:hidden">
+          <div style="width:60%;height:100%;background:linear-gradient(90deg,var(--brand),#25b491)"></div>
+        </div>
+        <p style="font-size:11.5px;color:var(--ink-3);margin:7px 0 0">6 / 10 集 · 剩余 4 集</p>
+      </div>
+    </aside>
+
+    <!-- 中：主内容 -->
+    <main class="main" id="main">
+
+      <!-- 1. 主题领域概览 -->
+      <section class="section overview" id="overview">
+        <div class="section-head">
+          <h2>荒诞情景喜剧这一类型在讲什么</h2>
+          <a class="section-link" href="#deep">读类型解析</a>
+        </div>
+        <p class="lead-para">
+          都市荒诞喜剧是情景喜剧里偏冷门的一支：它保留固定场景与固定班底，却把笑点建立在“成年人体面崩塌”的瞬间。绿帽子风云俱乐部在线正是这一路数的典型样本——六位主角每周在天台俱乐部聚会，用互相拆台的方式处理婚姻猜疑、职场站队、亲戚攀比这类真实焦虑。全剧不靠夸张动作博笑，而是靠对话里的错位感与集体沉默制造荒诞。
+        </p>
+        <p>
+          这类内容通常包含几个方向：单元误会剧（单集独立成篇，误会层层叠加）、群像关系剧（多线交叉、人物弧光明显）、反讽社会剧（用一个夸张设定映射现实话题）。本剧更接近前两者的混合：每集有一个独立误会事件，同时主线持续推进会员之间微妙的关系变化。剧中的“绿帽子”并非字面指向，而是被处理成一个关于猜疑与自我证明的隐喻装置。
+        </p>
+        <p>
+          当前值得关注的具体内容有三类：第二季新增的“假面茶话会”单元、角色档案中首次公开的会长往事，以及幕后花絮里编剧谈到的“如何把尴尬写得不油腻”。对刚接触这类剧的观众，建议先看第一季第 3 集《谁动了我的车位》，它把误会结构、群像调度和台词密度都压在一集里，是最能判断是否合口味的样本。
+        </p>
+        <div class="stat-row">
+          <div class="stat"><b>22</b><span>已上线正片集数</span></div>
+          <div class="stat"><b>18</b><span>核心角色档案</span></div>
+          <div class="stat"><b>46</b><span>台词金句收录</span></div>
+          <div class="stat"><b>8.4</b><span>观众综合评分</span></div>
+        </div>
+      </section>
+
+      <!-- 2. 精选内容推荐 -->
+      <section class="section" id="featured">
+        <div class="section-head">
+          <h2>精选剧集与单元故事</h2>
+          <p class="section-desc">按单元事件与角色线挑出的 8 个代表条目，每一条都能单独观看。</p>
+        </div>
+        <div class="card-grid">
+
+          <article class="film-card" data-key="谁动了我的车位 第一季 误会 群像">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-chewei03/400/300" alt="谁动了我的车位剧集封面：地下车库争吵场景" width="400" height="300" loading="lazy">
+              <span class="film-badge">S1 · EP.03</span>
+            </figure>
+            <div class="film-body">
+              <h3>谁动了我的车位</h3>
+              <div class="tags">
+                <span class="tag t-brand">单元误会</span>
+                <span class="tag">群像调度</span>
+                <span class="tag">入门推荐</span>
+              </div>
+              <p class="film-note">一个被占的车位引发六人连环猜疑，每句解释都变成新证据。全剧结构最紧凑的一集，适合用来判断是否合口味。</p>
+              <div class="film-foot"><span>热度 9.6</span><span class="score">★ 8.9</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="假面茶话会 第二季 新集 反转">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-chahua06/400/300" alt="假面茶话会剧集封面：天台长桌与面具" width="400" height="300" loading="lazy">
+              <span class="film-badge">S2 · EP.06</span>
+            </figure>
+            <div class="film-body">
+              <h3>假面茶话会</h3>
+              <div class="tags">
+                <span class="tag t-accent">最新上线</span>
+                <span class="tag">身份反转</span>
+                <span class="tag">天台夜戏</span>
+              </div>
+              <p class="film-note">会员们戴面具匿名吐槽，结果每句话都精准命中在场某人的秘密。本季目前反转密度最高的一集，收尾留了主线钩子。</p>
+              <div class="film-foot"><span>热度 9.2</span><span class="score">★ 8.7</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="会长的第七个理由 角色 往事">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-huizhang11/400/300" alt="会长的第七个理由剧集封面：旧办公室与档案柜" width="400" height="300" loading="lazy">
+              <span class="film-badge">S2 · EP.02</span>
+            </figure>
+            <div class="film-body">
+              <h3>会长的第七个理由</h3>
+              <div class="tags">
+                <span class="tag t-gold">角色往事</span>
+                <span class="tag">主线推进</span>
+                <span class="tag">慢热</span>
+              </div>
+              <p class="film-note">会长为何坚持每周聚会，这一集给出第七个也是最难解释的理由。台词节奏偏慢，但补全了整个俱乐部的成立动机。</p>
+              <div class="film-foot"><span>热度 8.3</span><span class="score">★ 8.5</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="亲戚来了请关门 家庭 攀比">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-qinqi09/400/300" alt="亲戚来了请关门剧集封面：客厅年节餐桌" width="400" height="300" loading="lazy">
+              <span class="film-badge">S1 · EP.09</span>
+            </figure>
+            <div class="film-body">
+              <h3>亲戚来了请关门</h3>
+              <div class="tags">
+                <span class="tag t-brand">家庭攀比</span>
+                <span class="tag">年节特辑</span>
+                <span class="tag">群戏</span>
+              </div>
+              <p class="film-note">六位会员各自带亲戚来俱乐部，一场关于收入、孩子和房子的比较在客厅里失控。最能体现都市反讽气质的一集。</p>
+              <div class="film-foot"><span>热度 8.8</span><span class="score">★ 8.6</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="电梯里的十四分钟 密闭 对峙">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-dianti14/400/300" alt="电梯里的十四分钟剧集封面：电梯轿厢对峙画面" width="400" height="300" loading="lazy">
+              <span class="film-badge">S2 · EP.04</span>
+            </figure>
+            <div class="film-body">
+              <h3>电梯里的十四分钟</h3>
+              <div class="tags">
+                <span class="tag t-brand">密闭空间</span>
+                <span class="tag">双人对峙</span>
+                <span class="tag">高密度台词</span>
+              </div>
+              <p class="film-note">两人被困电梯十四分钟，把积压两季的矛盾一次说完。几乎单场景完成，是全剧台词密度最高的一集。</p>
+              <div class="film-foot"><span>热度 9.0</span><span class="score">★ 9.0</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="谁在群里发了那张图 社交媒体 误会">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-qun07/400/300" alt="谁在群里发了那张图剧集封面：手机聊天界面特写" width="400" height="300" loading="lazy">
+              <span class="film-badge">S2 · EP.01</span>
+            </figure>
+            <div class="film-body">
+              <h3>谁在群里发了那张图</h3>
+              <div class="tags">
+                <span class="tag t-accent">社交媒体</span>
+                <span class="tag">误会链</span>
+                <span class="tag">季首集</span>
+              </div>
+              <p class="film-note">一张被误解的截图在会员群里转了三圈，每个人都在用最坏的方式解读别人。第二季开场即高能，交代了新会员加入。</p>
+              <div class="film-foot"><span>热度 9.1</span><span class="score">★ 8.8</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="深夜食堂式圆场 治愈 群像">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-yuanchang12/400/300" alt="深夜食堂式圆场剧集封面：夜宵摊与围坐人群" width="400" height="300" loading="lazy">
+              <span class="film-badge">S1 · EP.12</span>
+            </figure>
+            <div class="film-body">
+              <h3>深夜食堂式圆场</h3>
+              <div class="tags">
+                <span class="tag t-gold">治愈收尾</span>
+                <span class="tag">第一季终</span>
+                <span class="tag">群像和解</span>
+              </div>
+              <p class="film-note">第一季收官集，所有误会在一顿夜宵里被逐个说开。笑点变少、情绪变重，是整季评价最分化的争议集。</p>
+              <div class="film-foot"><span>热度 8.5</span><span class="score">★ 8.2</span></div>
+            </div>
+          </article>
+
+          <article class="film-card" data-key="面试官是我前同事 职场 站队">
+            <figure>
+              <img src="https://picsum.photos/seed/lvmao-mianshi05/400/300" alt="面试官是我前同事剧集封面：会议室面试桌" width="400" height="300" loading="lazy">
+              <span class="film-badge">S1 · EP.05</span>
+            </figure>
+            <div class="film-body">
+              <h3>面试官是我前同事</h3>
+              <div class="tags">
+                <span class="tag t-brand">职场站队</span>
+                <span class="tag">反讽</span>
+                <span class="tag">单集独立</span>
+              </div>
+              <p class="film-note">会员去面试，发现面试官是当年被他抢过项目的同事。全程没有正面冲突，却处处是刀，适合职场观众对号入座。</p>
+              <div class="film-foot"><span>热度 8.7</span><span class="score">★ 8.6</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3. 最新更新 -->
+      <section class="section" id="latest">
+        <div class="section-head">
+          <h2>最新更新与播出动态</h2>
+          <a class="section-link" href="#timeline">看完整时间线</a>
+        </div>
+        <ul class="update-table">
+          <li><span class="ep new">新上线</span><div><div class="u-title">假面茶话会（S2 · EP.06）</div><div class="u-desc">正片已上线，全集 31 分钟，片尾彩蛋补充了会长与第七位会员的旧照。</div></div></li>
+          <li><span class="ep">花絮</span><div><div class="u-title">天台夜戏是怎么拍的</div><div class="u-desc">12 分钟幕后特辑，摄影指导讲解如何用一盏路灯完成整场群戏布光。</div></div></li>
+          <li><span class="ep">档案</span><div><div class="u-title">角色档案：会员“老周”</div><div class="u-desc">新增人物小传，补齐他在第一季第 9 集中未解释的家庭背景。</div></div></li>
+          <li><span class="ep">直播</span><div><div class="u-title">今晚 20:00 会员茶话会</div><div class="u-desc">编剧与两位主演连麦，聊第二季后四集的拍摄顺序与删减片段。</div></div></li>
+          <li><span class="ep">金句</span><div><div class="u-title">台词库新增 8 条</div><div class="u-desc">收录第 6 集中关于“面子”的三段对话，标注了出现时间点。</div></div></li>
+          <li><span class="ep">预告</span><div><div class="u-title">第 7 集《借条》先导预告</div><div class="u-desc">45 秒预告已放出，主线将转向一笔说不清来源的借款。</div></div></li>
+          <li><span class="ep">评分</span><div><div class="u-title">第二季评分更新至 8.6</div><div class="u-desc">较开播时上升 0.3，第 4 集《电梯里的十四分钟》贡献最多好评。</div></div></li>
+          <li><span class="ep">活动</span><div><div class="u-title">线下观影会·上海场</div><div class="u-desc">12 月 14 日放映第 1 至 3 集，映后有主创问答环节，需提前登记。</div></div></li>
+          <li><span class="ep">归档</span><div><div class="u-title">第一季全集上线高清修复版</div><div class="u-desc">12 集画面重新调色，字幕时间轴同步校正，老观众可重看对比。</div></div></li>
+          <li><span class="ep">周边</span><div><div class="u-title">会员牌钥匙扣开售</div><div class="u-desc">复刻剧中天台俱乐部的金属会员牌，首批 500 套，附编号卡。</div></div></li>
+        </ul>
+      </section>
+
+      <!-- 4. 分类入口 + 筛选 -->
+      <section class="section" id="category">
+        <div class="section-head">
+          <h2>按类型筛选剧集</h2>
+          <p class="section-desc">点击分类可筛选上方精选剧集，再次点击取消筛选。</p>
+        </div>
+        <div class="cat-grid" id="catGrid" role="group" aria-label="剧集类型筛选">
+          <button class="cat-btn active" type="button" data-filter="all"><span class="cat-name">全部剧集</span><span class="cat-n">8 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="单元误会"><span class="cat-name">单元误会</span><span class="cat-n">3 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="群像调度"><span class="cat-name">群像调度</span><span class="cat-n">4 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="职场站队"><span class="cat-name">职场站队</span><span class="cat-n">2 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="家庭攀比"><span class="cat-name">家庭攀比</span><span class="cat-n">1 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="密闭空间"><span class="cat-name">密闭空间</span><span class="cat-n">1 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="社交媒体"><span class="cat-name">社交媒体</span><span class="cat-n">1 个条目</span></button>
+          <button class="cat-btn" type="button" data-filter="治愈收尾"><span class="cat-name">治愈收尾</span><span class="cat-n">1 个条目</span></button>
+        </div>
+        <div class="filter-note">
+          当前筛选：<b id="filterLabel">全部剧集</b>
+          <span aria-hidden="true">·</span>
+          <span id="filterCount">显示 8 个条目</span>
+        </div>
+        <div class="filter-empty" id="filterEmpty">该分类下暂无匹配条目，请切换其他类型或查看全部剧集。</div>
+      </section>
+
+      <!-- 5. 深度解析 -->
+      <section class="section deep" id="deep">
+        <div class="section-head">
+          <h2>深度解析：荒诞喜剧的笑点从哪里来</h2>
+        </div>
+
+        <h3><span class="k">1</span>误会结构与沉默节奏</h3>
+        <p>
+          本剧最稳定的笑点机制是“信息差加沉默”。每一集都会让某个角色掌握一条别人不知道的信息，然后让所有人围绕这条信息展开自我辩护。真正好笑的地方往往不是台词本身，而是角色说完之后那两秒没人接话的停顿。编剧在花絮里提到，第二季刻意把平均停顿拉长到 2.5 秒，让尴尬有发酵空间。
+        </p>
+        <ul>
+          <li><strong>误会来源</strong>：多为截图、转述、误听，成本极低，观众容易代入。</li>
+          <li><strong>解除方式</strong>：几乎不靠外部证据，而靠某人主动承认一件更丢脸的事。</li>
+          <li><strong>收尾原则</strong>：每集结尾留一个未解释的小细节，供下一集回收。</li>
+        </ul>
+
+        <h3><span class="k">2</span>群像剧的角色分工</h3>
+        <p>
+          六位会员并不是平均用力。会长负责提出荒谬规则，老周负责把规则当真，年轻会员负责拆穿，剩下三人分别承担情绪爆发、冷眼旁观和居中圆场。这种分工让每一集即使换了事件，人物反应依然可预期又不至于重复。
+        </p>
+        <div class="pull">
+          <em>观察点：</em>当一集里出现两个以上角色同时沉默，通常意味着本集主线误会已经失控，接下来必然有一次集体摊牌。
+        </div>
+
+        <h3><span class="k">3</span>与其他都市喜剧的差别</h3>
+        <p>
+          相比以家庭为核心的都市情景剧，本剧把场景固定在天台俱乐部，天然带有一点“局外人聚会”的意味；相比纯段子式的短剧，它又保留了连续两季的主线关系变化。这种混合结构的代价是节奏偏慢，前两集需要耐心；回报是人物弧光完整，看到第二季会明显感到角色在变化。
+        </p>
+
+        <h3><span class="k">4</span>判断一集值不值得看的三个维度</h3>
+        <ul>
+          <li><strong>事件成本</strong>：事件越小、后果越大，荒诞感越强，如车位、截图、借条。</li>
+          <li><strong>台词密度</strong>：单集超过 40 分钟或对话极少的集数，通常偏向情绪表达而非笑点。</li>
+          <li><strong>主线权重</strong>：涉及会长往事与会员去留的集数属于必看，其余可跳看。</li>
+        </ul>
+      </section>
+
+      <!-- 6. 体验指南 -->
+      <section class="section" id="guide">
+        <div class="section-head">
+          <h2>追剧顺序与投入判断</h2>
+          <p class="section-desc">第一次接触这类荒诞群像剧，可以按下面的顺序投入时间。</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <div>
+              <h4>先看一集独立单元，判断是否吃这套幽默</h4>
+              <p>推荐第一季第 3 集《谁动了我的车位》。单集闭环、不依赖前情，看完能明确自己是否能接受这种靠沉默和错位推进的喜剧节奏。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h4>确认喜欢后，按季顺序补主线</h4>
+              <p>第一季第 1 至 2 集信息量偏低但交代人物关系，建议倍速看完；第 4 到 8 集是单元质量最稳定的一段，可以正常速度观看。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h4>把高台词密度集数单独挑出来重看</h4>
+              <p>《电梯里的十四分钟》和《假面茶话会》适合二次观看，第一次追剧情，第二次看台词里的伏笔与角色微表情。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h4>用主线权重决定是否追第二季</h4>
+              <p>如果你更在意单集笑点，第二季前两集可以跳；如果在意会长往事与会员关系变化，从第 2 集《会长的第七个理由》开始最连贯。</p>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h4>类似条目怎么比较</h4>
+              <p>同为都市群像喜剧，若你偏好密集反转可选密闭空间类单元，偏好生活流可选家庭攀比类单元；本剧的优势在两季连贯的人物关系，劣势是单集爆发力有限。</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="section" id="faq">
+        <div class="section-head">
+          <h2>常见问答</h2>
+          <p class="section-desc">关于更新节奏、观看顺序与类型判断的高频问题。</p>
+        </div>
+
+        <details class="faq-item" open>
+          <summary>绿帽子风云俱乐部在线一般多久更新一集？</summary>
+          <p class="ans">第二季为周更，每周四 20:00 上线一集正片，偶尔同步放出 5 到 12 分钟的幕后花絮。第一季曾采用双周更，因此两季的追更节奏不同，补剧时不必按同一频率安排。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>第一次看，从哪一集开始比较好？</summary>
+          <p class="ans">建议从第一季第 3 集《谁动了我的车位》入手，它是结构最完整的独立单元；确认喜欢后再回到第 1 集补人物关系，这样不容易被前两集较慢的铺垫劝退。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>单元误会剧和群像关系剧有什么区别？</summary>
+          <p class="ans">单元误会剧每集独立闭环，误会解除即结束，适合跳看；群像关系剧靠多线交叉与人物变化推进，单集只是片段。本剧是两者的混合，因此跳看会漏掉部分角色动机，但不会影响理解单集笑点。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>这部剧的“绿帽子”是字面意思吗？</summary>
+          <p class="ans">不是。剧名里的说法被处理成一个关于猜疑与自我证明的隐喻装置，实际剧情围绕的是会员之间互相揣测与体面焦虑，全剧没有低俗桥段，更接近都市反讽。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>这类荒诞喜剧的评判标准通常是什么？</summary>
+          <p class="ans">常见看三点：误会是否成立且不牵强、角色反应是否符合自身性格、沉默与停顿是否有效。三点都稳的集数通常评分较高，例如《电梯里的十四分钟》；只靠台词堆砌而缺少停顿的集数，往往评价分化。</p>
+        </details>
+
+        <details class="faq-item">
+          <summary>第二季没看第一季能直接看吗？</summary>
+          <p class="ans">可以看单集笑点，但会漏掉会长往事与会员去留两条主线。若时间有限，至少补第一季第 3 集与第 12 集，再进入第二季第 2 集，理解成本最低。</p>
+        </details>
+      </section>
+
+      <!-- 8. 用户评论 -->
+      <section class="section" id="comments">
+        <div class="section-head">
+          <h2>观众短评</h2>
+          <p class="section-desc">围绕具体条目与类型的真实口吻反馈，含中性评价。</p>
+        </div>
+        <div class="comment-grid">
+          <div class="comment"><div class="who"><span class="avatar" style="background:#0e7a5f">林</span><span class="nick">林间有雾</span><span class="meta">12-03</span></div><p>《电梯里的十四分钟》我看了三遍，两个人在那么小的空间里把两季的怨气说完，最后一句反而最轻，处理得很克制。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c8452f">周</span><span class="nick">周末不加班</span><span class="meta">12-03</span></div><p>《假面茶话会》的反转有点刻意，但胜在节奏，戴面具那段每个人都像在说自己。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b98311">陈</span><span class="nick">陈小满</span><span class="meta">12-02</span></div><p>第一季第 12 集我不太买账，笑点突然变少，情绪又没收住，属于想拔高但没拔上去。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3c4550">阿</span><span class="nick">阿岚看剧</span><span class="meta">12-02</span></div><p>《谁动了我的车位》是最适合安利的，我拿它给三个朋友试看，两个当天就补完了第一季。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#0e7a5f">老</span><span class="nick">老周本人</span><span class="meta">12-01</span></div><p>职场那两集太真实了，面试遇到前同事那段，我全程脚趾抠地，但又忍不住看完。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c8452f">南</span><span class="nick">南方有雨</span><span class="meta">12-01</span></div><p>会长的往事线铺得太散，第二季第 2 集才讲清楚，前面几集看得有点云里雾里。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b98311">柠</span><span class="nick">柠檬汽水</span><span class="meta">11-30</span></div><p>喜欢这种不靠大喊大叫的喜剧，沉默两秒比吼十句好笑。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3c4550">王</span><span class="nick">王工不写代码</span><span class="meta">11-30</span></div><p>《谁在群里发了那张图》简直是当代社交实录，我转发给同事，他们以为是我拍的。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#0e7a5f">海</span><span class="nick">海边旧书店</span><span class="meta">11-29</span></div><p>整体不错，但第二季前三集节奏偏慢，我差点弃剧，第 4 集才回来。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c8452f">木</span><span class="nick">木子李</span><span class="meta">11-29</span></div><p>《亲戚来了请关门》适合过年放给全家看，笑完还能顺便讨论一下攀比问题。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b98311">小</span><span class="nick">小满的猫</span><span class="meta">11-28</span></div><p>会员牌钥匙扣我买了，做工比想象中好，就是发货有点慢。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3c4550">顾</span><span class="nick">顾左右而言他</span><span class="meta">11-28</span></div><p>希望第三季能少一点主线，多一点纯单元，第二季主线占比有点高。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#0e7a5f">阿</span><span class="nick">阿May追剧</span><span class="meta">11-27</span></div><p>台词写得真好，尤其是那些没说完的半句，比说完更有味道。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#c8452f">一</span><span class="nick">一只咸鱼</span><span class="meta">11-27</span></div><p>评分 8.4 有点高了吧，我觉得 8 左右，可能我笑点比较高。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#b98311">晚</span><span class="nick">晚风慢慢</span><span class="meta">11-26</span></div><p>从第 3 集入坑的，现在每周四蹲更新，已经变成固定节目。</p></div>
+          <div class="comment"><div class="who"><span class="avatar" style="background:#3c4550">大</span><span class="nick">大橘为重</span><span class="meta">11-26</span></div><p>幕后花絮比正片还好看，讲布光那期我反复看了两遍。</p></div>
+        </div>
+      </section>
+
+      <!-- 9. 相关资讯 -->
+      <section class="section" id="news">
+        <div class="section-head">
+          <h2>剧集资讯</h2>
+          <a class="section-link" href="#latest">更多更新</a>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <figure><img src="https://picsum.photos/seed/lvmao-news01/600/400" alt="假面茶话会上线相关资讯配图：天台长桌布景" width="600" height="400" loading="lazy"></figure>
+            <div>
+              <h3>第二季第 6 集《假面茶话会》上线，片尾彩蛋补全旧照</h3>
+              <div class="date">2026-12-03</div>
+              <p>本集采用匿名吐槽设定，六位会员各戴面具发言，片尾新增一张成立初期的合照，为会长往事线补上关键细节。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <figure><img src="https://picsum.photos/seed/lvmao-news02/600/400" alt="线下观影会资讯配图：小型放映厅" width="600" height="400" loading="lazy"></figure>
+            <div>
+              <h3>上海线下观影会 12 月 14 日放映前三集，映后有主创问答</h3>
+              <div class="date">2026-12-01</div>
+              <p>活动限 120 人，放映第一季第 1 至 3 集，编剧与两位主演到场。登记通道已开放，名额按提交顺序确认。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <figure><img src="https://picsum.photos/seed/lvmao-news03/600/400" alt="第一季高清修复资讯配图：调色工作台" width="600" height="400" loading="lazy"></figure>
+            <div>
+              <h3>第一季 12 集高清修复版上线，画面重新调色</h3>
+              <div class="date">2026-11-28</div>
+              <p>修复重点在天台夜戏的暗部层次，字幕时间轴同步校正。老观众可对照原版观察布光差异，部分镜头亮度提升明显。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <figure><img src="https://picsum.photos/seed/lvmao-news04/600/400" alt="评分变化资讯配图：评分曲线图" width="600" height="400" loading="lazy"></figure>
+            <div>
+              <h3>第二季评分升至 8.6，第 4 集成口碑转折点</h3>
+              <div class="date">2026-11-25</div>
+              <p>开播时评分为 8.3，随着密闭空间单元上线，短评数量与正面比例同步上升。第 4 集目前是第二季单集评分最高的一集。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <figure><img src="https://picsum.photos/seed/lvmao-news05/600/400" alt="台词库更新资讯配图：剧本标注页" width="600" height="400" loading="lazy"></figure>
+            <div>
+              <h3>台词库新增 8 条，围绕“面子”的三段对话被重点标注</h3>
+              <div class="date">2026-11-22</div>
+              <p>本次更新收录第 6 集的三段长对话，并标注出现时间点与前后语境，方便回看时定位。台词库累计收录 46 条。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <figure><img src="https://picsum.photos/seed/lvmao-news06/600/400" alt="周边开售资讯配图：金属会员牌钥匙扣" width="600" height="400" loading="lazy"></figure>
+            <div>
+              <h3>会员牌钥匙扣首批 500 套开售，附独立编号卡</h3>
+              <div class="date">2026-11-19</div>
+              <p>周边复刻剧中天台俱乐部的金属会员牌，尺寸与道具一致，随附编号卡。首批售完后将根据反馈决定是否补货。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10. 相关推荐 -->
+      <section class="section" id="related">
+        <div class="section-head">
+          <h2>延伸方向与相关条目</h2>
+          <p class="section-desc">从本剧出发可以继续看的具体方向、单元与人物线。</p>
+        </div>
+        <div class="tag-index">
+          <a href="#deep">沉默喜剧的停顿设计<span>解析</span></a>
+          <a href="#featured">密闭空间单元<span>2 集</span></a>
+          <a href="#featured">职场站队单元<span>2 集</span></a>
+          <a href="#featured">家庭攀比单元<span>1 集</span></a>
+          <a href="#timeline">会长往事线<span>主线</span></a>
+          <a href="#guide">第一季补剧顺序<span>指南</span></a>
+          <a href="#faq">单元剧与连续剧比较<span>问答</span></a>
+          <a href="#rank">会员热度榜前十<span>榜单</span></a>
+        </div>
+      </section>
+
+      <!-- 11. 补充板块：榜单 -->
+      <section class="section" id="rank">
+        <div class="section-head">
+          <h2>会员热度榜</h2>
+          <p class="section-desc">按近期观看完成度与讨论量排序的 8 个条目。</p>
+        </div>
+        <ul class="rank-list">
+          <li><div><div class="rank-title">谁动了我的车位</div><div class="rank-sub">S1 · EP.03 · 完成度 94%</div></div><div class="rank-bar"><i style="width:94%"></i></div></li>
+          <li><div><div class="rank-title">假面茶话会</div><div class="rank-sub">S2 · EP.06 · 完成度 91%</div></div><div class="rank-bar"><i style="width:91%"></i></div></li>
+          <li><div><div class="rank-title">电梯里的十四分钟</div><div class="rank-sub">S2 · EP.04 · 完成度 89%</div></div><div class="rank-bar"><i style="width:89%"></i></div></li>
+          <li><div><div class="rank-title">谁在群里发了那张图</div><div class="rank-sub">S2 · EP.01 · 完成度 86%</div></div><div class="rank-bar"><i style="width:86%"></i></div></li>
+          <li><div><div class="rank-title">亲戚来了请关门</div><div class="rank-sub">S1 · EP.09 · 完成度 82%</div></div><div class="rank-bar"><i style="width:82%"></i></div></li>
+          <li><div><div class="rank-title">面试官是我前同事</div><div class="rank-sub">S1 · EP.05 · 完成度 78%</div></div><div class="rank-bar"><i style="width:78%"></i></div></li>
+          <li><div><div class="rank-title">会长的第七个理由</div><div class="rank-sub">S2 · EP.02 · 完成度 71%</div></div><div class="rank-bar"><i style="width:71%"></i></div></li>
+          <li><div><div class="rank-title">深夜食堂式圆场</div><div class="rank-sub">S1 · EP.12 · 完成度 66%</div></div><div class="rank-bar"><i style="width:66%"></i></div></li>
+        </ul>
+      </section>
+
+      <!-- 12. 补充板块：时间线 -->
+      <section class="section" id="timeline">
+        <div class="section-head">
+          <h2>播出时间线</h2>
+          <p class="section-desc">从第一季开播到第二季当前进度的关键节点。</p>
+        </div>
+        <ul class="timeline">
+          <li><div class="t-date">2025-09-12</div><div class="t-title">第一季第 1 集开播</div><div class="t-desc">首集《天台上的第一个会员》上线，交代俱乐部成立与六人初识。</div></li>
+          <li><div class="t-date">2025-10-24</div><div class="t-title">《谁动了我的车位》成为出圈集</div><div class="t-desc">单集讨论量在两周内翻了三倍，成为多数观众入坑的起点。</div></li>
+          <li><div class="t-date">2025-12-05</div><div class="t-title">第一季收官</div><div class="t-desc">第 12 集《深夜食堂式圆场》上线，评分出现短暂分化。</div></li>
+          <li><div class="t-date">2026-09-18</div><div class="t-title">第二季开播</div><div class="t-desc">第 1 集《谁在群里发了那张图》上线，新会员加入主线。</div></li>
+          <li><div class="t-date">2026-10-30</div><div class="t-title">《电梯里的十四分钟》上线</div><div class="t-desc">密闭空间单元成为第二季口碑转折点，评分回升至 8.6。</div></li>
+          <li><div class="t-date">2026-12-03</div><div class="t-title">第 6 集《假面茶话会》上线</div><div class="t-desc">第二季进度过半，剩余 4 集按周更节奏推进。</div></li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- 右：辅助栏 -->
+    <aside class="side side-right" aria-label="热榜与更新流">
+      <div class="side-card">
+        <p class="side-title">热榜 TOP 8</p>
+        <ol class="hot-list">
+          <li><a href="#featured">谁动了我的车位</a></li>
+          <li><a href="#featured">假面茶话会</a></li>
+          <li><a href="#featured">电梯里的十四分钟</a></li>
+          <li><a href="#featured">谁在群里发了那张图</a></li>
+          <li><a href="#featured">亲戚来了请关门</a></li>
+          <li><a href="#featured">面试官是我前同事</a></li>
+          <li><a href="#featured">会长的第七个理由</a></li>
+          <li><a href="#featured">深夜食堂式圆场</a></li>
+        </ol>
+      </div>
+
+      <div class="side-card">
+        <p class="side-title">实时更新流</p>
+        <ul class="update-feed">
+          <li><time>12-03</time><span>第 6 集《假面茶话会》正片上线</span></li>
+          <li><time>12-03</time><span>角色档案新增“老周”小传</span></li>
+          <li><time>12-02</time><span>天台夜戏布光花絮发布</span></li>
+          <li><time>12-01</time><span>上海观影会登记开启</span></li>
+          <li><time>11-30</time><span>台词库新增 8 条金句</span></li>
+          <li><time>11-29</time><span>第 7 集《借条》预告放出</span></li>
+          <li><time>11-28</time><span>第一季高清修复版上线</span></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <p class="side-title">一句话判断</p>
+        <p style="font-size:13px;color:var(--ink-2);line-height:1.8;margin:0">
+          喜欢靠对话和沉默推进的喜剧，从第 3 集入坑；偏爱主线与人物弧光，按季顺序看。第二季剩 4 集，周更。
+        </p>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-name">绿帽子风云俱乐部在线</span>
+        <div class="brand-sub" style="letter-spacing:.16em;font-size:10.5px;margin-top:3px">CLUB&nbsp;GREEN&nbsp;HAT</div>
+        <p>荒诞黑色喜剧情景剧，以天台俱乐部为固定场景，用单元误会与群像关系讲都市里的体面焦虑。两季连载中，周更。</p>
+      </div>
+      <div class="footer-col">
+        <h4>观看</h4>
+        <ul>
+          <li><a href="#featured">精选剧集</a></li>
+          <li><a href="#latest">最新更新</a></li>
+          <li><a href="#category">分类筛选</a></li>
+          <li><a href="#rank">会员热度榜</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#overview">类型概览</a></li>
+          <li><a href="#deep">深度解析</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#timeline">播出时间线</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#comments">观众短评</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#related">相关推荐</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="note">
+        页面内评分、热度、完成度与更新时间为示例信息，用于呈现条目结构；剧集名称与角色设定为虚构创作。文字与版式版权归本站所有。
+      </div>
+      <div>© 2026 绿帽子风云俱乐部在线 · 内容示例站</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 分类筛选 ---------- */
+  var catGrid = document.getElementById('catGrid');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#featured .film-card'));
+  var filterLabel = document.getElementById('filterLabel');
+  var filterCount = document.getElementById('filterCount');
+  var filterEmpty = document.getElementById('filterEmpty');
+
+  function applyFilter(key, label){
+    var shown = 0;
+    cards.forEach(function(card){
+      var keys = (card.getAttribute('data-key') || '');
+      var match = (key === 'all') || keys.indexOf(key) !== -1;
+      card.classList.toggle('is-hidden', !match);
+      if(match) shown++;
+    });
+    filterLabel.textContent = label;
+    filterCount.textContent = '显示 ' + shown + ' 个条目';
+    filterEmpty.classList.toggle('show', shown === 0);
+  }
+
+  if(catGrid){
+    catGrid.addEventListener('click', function(e){
+      var btn = e.target.closest('.cat-btn');
+      if(!btn) return;
+      var btns = catGrid.querySelectorAll('.cat-btn');
+      Array.prototype.forEach.call(btns, function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      applyFilter(btn.getAttribute('data-filter'), btn.querySelector('.cat-name').textContent);
+    });
+  }
+
+  /* ---------- 站内查找 ---------- */
+  var input = document.getElementById('siteSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var feedbackText = document.getElementById('searchFeedbackText');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('.section'));
+
+  function clearHighlights(){
+    sections.forEach(function(s){ s.style.outline = ''; s.style.outlineOffset = ''; });
+  }
+
+  function runSearch(){
+    var q = (input.value || '').trim().toLowerCase();
+    clearHighlights();
+    if(!q){
+      feedback.classList.remove('show');
+      feedbackText.textContent = '';
+      return;
+    }
+    var matches = [];
+    sections.forEach(function(s){
+      var text = (s.textContent || '').toLowerCase();
+      if(text.indexOf(q) !== -1){ matches.push(s); }
+    });
+    feedback.classList.add('show');
+    if(matches.length === 0){
+      feedbackText.textContent = '未找到与“' + input.value.trim() + '”相关的内容，可尝试“车位”“电梯”“假面茶话会”或分类名称。';
+    } else {
+      feedbackText.textContent = '找到 ' + matches.length + ' 个相关板块：' + matches.slice(0,4).map(function(s){
+        var h = s.querySelector('h2');
+        return h ? h.textContent : '板块';
+      }).join('、') + (matches.length > 4 ? ' 等' : '');
+      matches.forEach(function(s){ s.style.outline = '2px solid #0e7a5f'; s.style.outlineOffset = '3px'; });
+    }
+  }
+
+  if(input){
+    var timer = null;
+    input.addEventListener('input', function(){
+      clearTimeout(timer);
+      timer = setTimeout(runSearch, 180);
+    });
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+      if(e.key === 'Escape'){ input.value = ''; runSearch(); }
+    });
+  }
+
+  /* ---------- 默认筛选状态 ---------- */
+  applyFilter('all', '全部剧集');
+})();
+</script>
+</body>
+  </html>
